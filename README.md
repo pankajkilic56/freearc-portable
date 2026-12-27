@@ -64,3 +64,4 @@ Turn off "delete archive after extraction" in the extraction settings on day one
 Freearc Portable is an independent portable build. FreeArc, Windows, and other product names are trademarks of their respective owners. This page is not affiliated with or endorsed by any of them.
 
 <!-- m:dffc1fb3b2 -->
+
